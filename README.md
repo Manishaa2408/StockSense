@@ -1,5 +1,3 @@
-
-```markdown
 # 📦 StockSense – Inventory & Warehouse Management System
 
 > **Odoo Hackathon Project**
@@ -277,4 +275,3 @@ All 18 functional modules have been fully implemented across backend APIs, datab
 | POST | `/api/v1/stock-transfers` | Execute stock transfer |
 | GET | `/api/v1/adjustments` | List inventory adjustments |
 | POST | `/api/v1/adjustments` | Perform inventory quantity adjustment |
-```
